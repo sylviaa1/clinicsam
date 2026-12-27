@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No-show Log | Clinic Admin</title>
+    <link rel="stylesheet" href="css/no-show.css">
+<script src="js/store.js"></script><script>guard(true)</script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Clinic Admin</h2>
+                <p>Management System</p>
+            </div>
+
+            <nav>
+                <a href="./admin.html">Dashboard</a>
+                <a href="./schedule.html">Schedule Manager</a>
+                <a href="./staff.html">Staff Roster</a>
+                <a href="./no-show.html" class="active">No-show Log</a>
+            </nav>
+
+            <a href="./admin.html" class="logout">Back to Dashboard</a>
+
+        </aside>
+
+        <!-- Main Content -->
+        <div class="content-wrapper">
+
+            <header class="topbar">
+                <div>
+                    <h2>No-show Log</h2>
+                    <p>Patient attendance management</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span>Admin</span>
+                </div>
+            </header>
+
+            <main class="main-content">
+
+                <!-- Welcome -->
+                <section class="welcome">
+                    <div>
+                        <h1>Missed Appointments</h1>
+                        <p>Track patients who did not attend their appointments.</p>
+                    </div>
+                </section>
+
+                <!-- Statistics -->
+                <section class="stats">
+
+                    <div class="card">
+                        <h3>Total No-shows</h3>
+                        <h2 id="totalNoShows">0</h2>
+                    </div>
+
+                    <div class="card">
+                        <h3>Today's No-shows</h3>
+                        <h2 id="todayNoShows">0</h2>
+                    </div>
+
+                    <div class="card">
+                        <h3>Repeated No-shows</h3>
+                        <h2 id="repeatedNoShows">0</h2>
+                    </div>
+
+                </section>
+
+                <!-- No-show Table -->
+                <section class="appointments-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>No-show Records</h2>
+                            <p>List of patients who missed their appointments.</p>
+                        </div>
+
+                        <input
+                            type="search"
+                            id="searchNoShow"
+                            placeholder="Search patient..."
+                        >
+                    </div>
+
+                    <div class="table-container">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Patient</th>
+                                    <th>Doctor</th>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Reason</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="noShowTable">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="js/no-show.js"></script>
+
+</body>
+</html>
