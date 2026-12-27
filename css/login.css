@@ -1,0 +1,2 @@
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#BFD3E6;color:#0B1F3B;font:16px system-ui,sans-serif}
+form{background:#fff;padding:36px;border-radius:12px;width:min(360px,92%)}label{display:block;margin:14px 0}input,button{width:100%;padding:12px;font:inherit;border-radius:8px;border:1px solid #BFD3E6;margin-top:4px}button{background:#0B1F3B;color:#fff}a{color:inherit}

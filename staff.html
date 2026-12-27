@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Staff Roster | Clinic Admin</title>
+
+    <link rel="stylesheet" href="css/staff.css">
+<script src="js/store.js"></script><script>guard(true)</script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Clinic Admin</h2>
+                <p>Management System</p>
+            </div>
+
+            <nav>
+                <a href="admin.html">⌂ Dashboard</a>
+                <a href="schedule.html">Schedule Manager</a>
+                <a href="staff.html" class="active">♟ Staff Roster</a>
+               <a href="no-show.html">No-show Log</a>
+            </nav>
+
+            <a href="admin.html" class="logout">Back to Dashboard</a>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Staff Roster</h2>
+                    <p>Manage clinic doctors and staff members.</p>
+                </div>
+
+                <div class="admin-profile">
+                    Admin
+                </div>
+
+            </header>
+
+
+            <!-- Welcome -->
+            <section class="welcome">
+
+                <div>
+                    <h1>Doctors & Staff</h1>
+                    <p>View and organize your clinic team.</p>
+                </div>
+
+            </section>
+
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Total Staff</h3>
+                    <h2 id="totalStaff">4</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Doctors</h3>
+                    <h2 id="totalDoctors">3</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Other Staff</h3>
+                    <h2 id="otherStaff">1</h2>
+                </div>
+
+            </section>
+
+
+            <!-- Staff List -->
+            <section class="staff-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Staff Members</h2>
+                        <p>Clinic team information.</p>
+                    </div>
+
+                    <input
+                        type="search"
+                        id="searchStaff"
+                        placeholder="Search staff..."
+                    >
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Specialization</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="staffTable">
+
+                            <tr>
+                                <td>Dr. Smith</td>
+                                <td>Doctor</td>
+                                <td>General Medicine</td>
+                                <td>smith@clinic.com</td>
+                                <td>0550123456</td>
+                                <td><span class="staff-status available">Available</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Dr. Johnson</td>
+                                <td>Doctor</td>
+                                <td>Dentist</td>
+                                <td>johnson@clinic.com</td>
+                                <td>0550234567</td>
+                                <td><span class="staff-status available">Available</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Dr. Brown</td>
+                                <td>Doctor</td>
+                                <td>Cardiology</td>
+                                <td>brown@clinic.com</td>
+                                <td>0550345678</td>
+                                <td><span class="staff-status unavailable">Unavailable</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Sarah Ahmed</td>
+                                <td>Receptionist</td>
+                                <td>Administration</td>
+                                <td>sarah@clinic.com</td>
+                                <td>0550456789</td>
+                                <td><span class="staff-status available">Available</span></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/staff.js"></script>
+
+</body>
+</html>
