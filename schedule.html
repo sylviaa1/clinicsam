@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Schedule Manager | Clinic Admin</title>
+
+    <link rel="stylesheet" href="css/schedule.css">
+<script src="js/store.js"></script><script>guard(true)</script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Clinic Admin</h2>
+                <p>Management System</p>
+            </div>
+
+            <nav>
+                <a href="admin.html">Dashboard</a>
+                <a href="schedule.html" class="active">Schedule Manager</a>
+                <a href="staff.html">Staff Roster</a>
+              <a href="./no-show.html">No-show Log</a>
+            </nav>
+
+            <a href="admin.html" class="logout">Back to Dashboard</a>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Schedule Manager</h2>
+                    <p>Manage clinic appointments</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span>Admin</span>
+                </div>
+
+            </header>
+
+
+            <!-- Welcome -->
+            <section class="welcome">
+
+                <div>
+                    <h1>Appointments</h1>
+                    <p>Review and manage patient appointment requests.</p>
+                </div>
+
+            </section>
+
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Total Appointments</h3>
+                    <h2 id="totalAppointments">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Today's Appointments</h3>
+                    <h2 id="todayAppointments">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Upcoming Appointments</h3>
+                    <h2 id="upcomingAppointments">0</h2>
+                </div>
+
+            </section>
+
+
+            <!-- Appointment Requests -->
+            <section class="appointments-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Appointment Requests</h2>
+                        <p>Review and manage patient booking requests.</p>
+                    </div>
+
+                    <input
+                        type="search"
+                        id="searchAppointment"
+                        placeholder="Search patient..."
+                    >
+
+                </div>
+
+
+                <!-- Requests Table -->
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Patient</th>
+                                <th>Doctor</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Reason</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+
+                        <tbody id="appointmentsTable"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="js/schedule.js"></script>
+
+</body>
+</html>

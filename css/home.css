@@ -1,0 +1,74 @@
+:root{--navy:#0B1F3B;--cream:#F4F1EA;--sky:#BFD3E6;--muted:#47576e;--line:#dfe5ec}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--navy);background:var(--cream);line-height:1.6}
+  a{color:inherit}
+  h1,h2,h3{line-height:1.2;letter-spacing:-.015em}
+  a:focus-visible,button:focus-visible{outline:3px solid #2f6fd0;outline-offset:3px}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}}
+  .wrap{width:min(1040px,90%);margin:0 auto}
+  h1{font-size:clamp(1.85rem,7.5vw,3.4rem);font-weight:700}
+  h2{font-size:clamp(1.5rem,3.5vw,1.9rem);text-align:center;margin-bottom:32px}
+  header{background:var(--sky);padding:16px 0;border-bottom:1px solid rgba(11,31,59,.1)}
+  header .wrap{display:flex;align-items:center;gap:24px}
+  header img{width:60px;height:60px;display:block}
+  nav{display:flex;gap:32px;margin-left:auto}
+  nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+  nav a:hover{text-decoration:underline;text-underline-offset:6px}
+  .login,.btn,.doctors a{text-decoration:none;font-weight:600;border-radius:8px;transition:background-color .2s,color .2s}
+  .login{border:1.5px solid var(--navy);padding:8px 20px;font-size:.95rem}
+  .btn{display:inline-block;background:var(--navy);color:#fff;padding:14px 32px}
+  .btn:hover{background:#1b365d}
+  .login:hover,.doctors a:hover{background:var(--navy);color:#fff}
+  .hero{background:var(--sky);text-align:center;padding-top:72px}
+  .hero .wrap{animation:rise .6s ease both}
+  .hero p{font-size:1.2rem;color:var(--muted);color:#24385a;margin:16px auto 32px;max-width:44ch}
+  .pulse{display:block;width:100%;height:56px;margin-top:24px;color:#fff}
+  .pulse path{stroke-dasharray:1;animation:draw 2s ease .3s both}
+  @keyframes draw{from{stroke-dashoffset:1}}
+  section{padding:72px 0 0;scroll-margin-top:16px}
+  ul{list-style:none;display:grid;gap:12px}
+  li{display:grid;align-items:center;gap:20px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 24px;transition:border-color .2s,box-shadow .2s}
+  li:hover{border-color:#8fadcb;box-shadow:0 6px 18px rgba(11,31,59,.08)}
+  li h3{font-size:1.05rem}
+  li p{color:var(--muted)}
+  .services li{grid-template-columns:auto 180px 1fr}
+  .services p{border-left:1px solid var(--line);padding-left:24px}
+  .ico{width:44px;height:44px;border-radius:10px;background:#e6eef6;display:grid;place-items:center}
+  .ico svg{width:24px;height:24px;fill:none;stroke:var(--navy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .doctors li{grid-template-columns:auto 180px 1fr auto}
+  .avatar{width:44px;height:44px;border-radius:50%;background:#e6eef6;display:grid;place-items:center;font-weight:600;font-size:.9rem}
+  .doctors a{border:1.5px solid var(--navy);padding:7px 18px;font-size:.9rem;text-align:center}
+  footer{background:var(--navy);color:#fff;text-align:center;padding:56px 0 32px;margin-top:80px}
+  footer .lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-block:1px solid rgba(191,211,230,.25);padding:24px 0;gap:20px}
+  footer b{display:block;color:var(--sky);font-weight:600;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+  footer small{display:block;margin-top:24px;opacity:.7}
+  @supports (animation-timeline:view()){
+    section h2,section li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+  }
+  @media (max-width:700px){
+    header .wrap{flex-wrap:wrap;justify-content:space-between;gap:10px}
+    nav{order:3;width:100%;justify-content:center;margin:0}
+    .hero{padding-top:48px}
+    .services li{grid-template-columns:auto 1fr;gap:8px 16px}
+    .services p{grid-column:1/-1;border:0;padding:0}
+    .doctors li{grid-template-columns:auto 1fr;gap:8px 16px}
+    .doctors p,.doctors a{grid-column:1/-1}
+  }
+  /* animations */
+  header .wrap{animation:fade .8s ease both}
+  @keyframes fade{from{opacity:0}}
+  .hero .wrap{animation:none}
+  .hero .wrap>*{animation:rise .7s ease both}
+  .hero .wrap>p{animation-delay:.15s}
+  .hero .wrap>.btn{animation-delay:.3s}
+  .pulse path{animation:beat 5s ease-in-out infinite}
+  @keyframes beat{0%{stroke-dashoffset:1;opacity:1}45%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .btn{transition:background-color .2s,translate .2s,box-shadow .2s}
+  .btn:hover{translate:0 -2px;box-shadow:0 10px 22px rgba(11,31,59,.22)}
+  li{transition:border-color .2s,box-shadow .2s,translate .2s}
+  li:hover{translate:0 -3px}
+  .ico svg{transition:scale .25s}
+  li:hover .ico svg{scale:1.15}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+  @media (max-width:700px){nav{gap:18px}nav a{white-space:nowrap;font-size:.88rem}}

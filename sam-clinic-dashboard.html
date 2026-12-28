@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Clinic | Patient dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/visitor-dashboard.css">
+</head>
+<body>
+<aside>
+  <div class="logo"><img src="assets/logo.png" alt="Sam Clinic logo" width="44" height="44" style="border-radius:50%;box-shadow:0 0 0 1px #ffffff55">Sam Clinic</div>
+  <nav>
+    <a href="#" aria-current="page">Dashboard</a>
+    <a href="book.html">Book appointment</a>
+    <a href="#" class="out" onclick="logout()">Log out</a>
+  </nav>
+</aside>
+<main>
+  <header class="top">
+    <div><h1>My dashboard</h1><p class="muted">Manage your appointments and follow your care.</p></div>
+    <div class="user"><span class="avatar" id="av"></span><div class="info"><b id="who"></b><div class="muted">Patient</div></div></div>
+  </header>
+
+  <section class="panel next">
+    <div>
+      <p>Your next appointment</p>
+      <strong id="nextWhen">No appointment yet</strong>
+      <p id="nextWho"></p>
+    </div>
+    <div class="actions"><button type="button" onclick="location.href='book.html'">Book appointment</button><button type="button" class="ghost" id="cancel">Cancel appointment</button></div>
+  </section>
+
+  <div class="stats"><div class="panel"><b id="up">0</b>Upcoming appointments</div><div class="panel"><b id="all">0</b>All bookings</div><div class="panel"><b id="ok">0</b>Accepted</div></div>
+
+  <div class="cols">
+    <section class="panel" id="appointments">
+      <div class="actions" style="justify-content:space-between;align-items:center"><h2>Upcoming appointments</h2></div>
+      <div class="scroll">
+        <table id="rows"></table>
+      </div>
+    </section>
+    <div class="stack">
+      
+      <section class="panel" id="profile">
+        <h2>My profile</h2>
+        <dl>
+          <div><dt>Email</dt><dd id="mail"></dd></div>
+        </dl>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="js/store.js"></script>
+<script src="js/visitor-dashboard.js"></script>
+</body>
+</html>
